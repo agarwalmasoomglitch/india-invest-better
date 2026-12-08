@@ -676,6 +676,39 @@ a.fcard:hover .fl svg{transform:translate(2px,-2px)}
 .faq .ans p{margin:0;padding:0 18px 20px;color:var(--ink-2);font-size:15px;line-height:1.6;max-width:66ch}
 .acc .body,.faq .ans{overflow:hidden}
 
+
+/* ---------- get in touch + whatsapp community ---------- */
+.ct-grid{display:grid;gap:18px}
+@media(min-width:860px){.ct-grid{grid-template-columns:1.15fr .85fr;gap:28px;align-items:stretch}}
+.ct-card{background:rgba(255,255,255,.04);border:1px solid var(--glass-line);border-radius:24px;padding:28px;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+@media(min-width:768px){.ct-card{padding:40px}}
+.ct-info{display:flex;flex-direction:column;justify-content:center}
+.ct-info .h2{margin:0;font-size:26px}
+.ct-info .h2 em{font-family:var(--serif);font-style:italic;font-variation-settings:'opsz' 72;color:var(--mint-3);font-size:1.08em}
+@media(min-width:768px){.ct-info .h2{font-size:30px}}
+@media(min-width:1024px){.ct-info .h2{font-size:34px}.ct-wa-h{font-size:28px}}
+.ct-sub{margin:8px 0 0;color:var(--mint-3);font-size:15px;font-weight:500}
+.ct-rule{width:100%;border:0;border-top:1px solid var(--glass-line);margin:26px 0}
+.ct-list{list-style:none;margin:0;padding:0;display:grid;gap:24px}
+.ct-list li{display:flex;align-items:center;gap:16px}
+.ct-ic{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(5,223,114,.1);border:1px solid var(--glass-line);color:var(--neon)}
+.ct-ic svg{width:21px;height:21px}
+.ct-lbl{display:block;font-size:13px;color:var(--mint-3);margin-bottom:3px}
+.ct-val{font-size:17px;color:#fff;font-weight:600;text-decoration:none;word-break:break-word;transition:color .25s var(--ease)}
+.ct-val:hover{color:var(--neon)}
+.ct-wa{text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(120% 120% at 50% 0%,#0B5239 0%,var(--d1) 55%,var(--d0) 100%)}
+.ct-eyebrow{margin:0;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mint-3);font-weight:600}
+.ct-wa-h{margin:8px 0 22px;font-size:26px;line-height:1.15;color:#fff}
+.ct-wa-h b{color:var(--neon)}
+.wa-qr{position:relative;display:block;width:200px;height:200px;background:#fff;border-radius:20px;padding:12px;box-shadow:0 24px 50px -22px rgba(0,0,0,.7)}
+.wa-qr img{width:100%;height:100%;display:block}
+.wa-badge{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:36px;height:36px;border-radius:10px;background:#fff;display:grid;place-items:center;box-shadow:0 1px 6px rgba(0,0,0,.2)}
+.wa-badge svg{width:24px;height:24px}
+.btn-wa{margin-top:24px;background:#25D366;color:#04301D;border:0;box-shadow:0 14px 30px -12px rgba(37,211,102,.55)}
+.btn-wa:hover{background:#2ee070}
+.btn-wa svg{width:19px;height:19px}
+.wa-scan{margin:14px 0 0;font-size:13px;color:var(--mint-3)}
+
 /* ---------- final CTA ---------- */
 .final{position:relative;overflow:hidden;background:#fff;color:var(--ink);padding:80px 0;text-align:center}
 .final-in{position:relative}
@@ -1815,6 +1848,38 @@ dialog.form::backdrop{background:rgba(4,46,32,.55);-webkit-backdrop-filter:blur(
     </div>
   </div>
 </section>
+
+<!-- ============ GET IN TOUCH + WHATSAPP COMMUNITY ============ -->
+<section class="sec dark" id="community" aria-labelledby="ct-title">
+  <div class="wrap ct-grid">
+    <div class="ct-card ct-info" data-r>
+      <h2 class="h2" id="ct-title">Get in <em>Touch</em></h2>
+      <p class="ct-sub">Admissions Office</p>
+      <hr class="ct-rule">
+      <ul class="ct-list">
+        <li>
+          <span class="ct-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+          <div><span class="ct-lbl">Email</span><a class="ct-val" href="mailto:masoom@indiainvestbetter.in">masoom@indiainvestbetter.in</a></div>
+        </li>
+        <li>
+          <span class="ct-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.885-9.885 9.885M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.142 1.595 5.945L0 24l6.335-1.652a12.062 12.062 0 005.71 1.447h.006c6.585 0 11.946-5.336 11.949-11.896 0-3.176-1.24-6.165-3.495-8.411"/></svg></span>
+          <div><span class="ct-lbl">WhatsApp Community</span><a class="ct-val" href="https://chat.whatsapp.com/KpX6vouKF2X8xXn2x81iFK" target="_blank" rel="noopener">Join for live updates</a></div>
+        </li>
+      </ul>
+    </div>
+    <div class="ct-card ct-wa" data-r>
+      <p class="ct-eyebrow">Live updates on webinars &amp; admissions</p>
+      <h3 class="ct-wa-h">Join Our <b>WhatsApp Community</b></h3>
+      <a class="wa-qr" href="https://chat.whatsapp.com/KpX6vouKF2X8xXn2x81iFK" target="_blank" rel="noopener" aria-label="Join the India Invest Better WhatsApp community">
+        <img src="whatsapp-qr.svg" alt="QR code linking to the India Invest Better WhatsApp community" width="196" height="196" loading="lazy" decoding="async">
+        <span class="wa-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.885-9.885 9.885M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.142 1.595 5.945L0 24l6.335-1.652a12.062 12.062 0 005.71 1.447h.006c6.585 0 11.946-5.336 11.949-11.896 0-3.176-1.24-6.165-3.495-8.411"/></svg></span>
+      </a>
+      <a class="btn btn-wa" href="https://chat.whatsapp.com/KpX6vouKF2X8xXn2x81iFK" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.885-9.885 9.885M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.142 1.595 5.945L0 24l6.335-1.652a12.062 12.062 0 005.71 1.447h.006c6.585 0 11.946-5.336 11.949-11.896 0-3.176-1.24-6.165-3.495-8.411"/></svg> Join the Community</a>
+      <p class="wa-scan">Tap the button, or scan the QR to join</p>
+    </div>
+  </div>
+</section>
+
 </main>
 
 <!-- ============ FOOTER ============ -->
